@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --bg-canvas: #faf9f6;
+    --bg-surface: #f3f1eb;
+    --border-hairline: #e4e0d8;
+    --text-primary: #1a1a1d;
+    --text-muted: #5c5c64;
+    --accent-primary: #2f4858;
+    --accent-secondary: #8c6a3e;
+  }
+
+  .dark {
+    color-scheme: dark;
+    --bg-canvas: #121214;
+    --bg-surface: #19191d;
+    --border-hairline: #2a2a30;
+    --text-primary: #f2efe9;
+    --text-muted: #a09d95;
+    --accent-primary: #7fa1b8;
+    --accent-secondary: #c49b66;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(92, 92, 100, 0.25);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(92, 92, 100, 0.45);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.theme-switching *,
+.theme-switching *::before,
+.theme-switching *::after {
+  transition: none !important;
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
