@@ -37,7 +37,7 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
         <div className="flex items-center gap-2.5">
           <Heart className="h-4 w-4 text-bronze dark:text-bronze-light" />
           <h2 className="font-serif text-xl font-medium tracking-tight">
-            Apoyo voluntario vía PayPal
+            Apoyo voluntario vía Ko-fi
           </h2>
         </div>
         <button
@@ -54,7 +54,7 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
         <p>
           Ágora es un proyecto independiente, gratuito, sin publicidad y sin venta de datos. Si te
           resulta útil y deseas contribuir voluntariamente a su mantenimiento, puedes hacerlo a
-          través de PayPal.
+          través de Ko-fi.
         </p>
 
         {hasUrl ? (
@@ -65,19 +65,19 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
               rel="noopener noreferrer"
               className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#0070BA] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#005ea6]"
             >
-              <span>Continuar a PayPal</span>
+              <span>Continuar a Ko-fi</span>
               <ExternalLink className="h-4 w-4" />
             </a>
           </div>
         ) : (
           <div className="rounded-lg border border-ivory-border bg-ivory-soft p-4 text-xs dark:border-charcoal-border dark:bg-charcoal-surface">
             <p className="font-medium text-graphite dark:text-[#F2EFE9]">
-              Enlace de PayPal pendiente de configurar
+              Enlace de Ko-fi pendiente de configurar
             </p>
             <p className="mt-1">
-              Añade tu enlace personal de PayPal (<span className="font-mono">paypal.me</span> o
-              botón de donación) en <span className="font-mono">src/config/donations.ts</span>{' '}
-              para activar la redirección directa a PayPal.
+              Añade tu enlace personal de Ko-fi (<span className="font-mono">ko-fi.com/...</span>) en{' '}
+              <span className="font-mono">src/config/donations.ts</span> para activar la
+              redirección directa a Ko-fi.
             </p>
           </div>
         )}
