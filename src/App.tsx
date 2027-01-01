@@ -436,13 +436,16 @@ export function App() {
                 title="Instagram de Litteráfilo"
                 className="inline-flex items-center gap-2 text-graphite-muted transition-colors hover:text-graphite dark:text-[#A09D95] dark:hover:text-[#F2EFE9]"
               >
-                <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#1A1916] p-[3px] dark:bg-transparent dark:p-0">
-                  <img
-                    src="./logo-litterafilo.webp"
-                    alt=""
-                    className="h-full w-full object-contain"
-                  />
-                </span>
+                <img
+                  src="./logo-litterafilo-light.png"
+                  alt=""
+                  className="h-4 w-4 shrink-0 object-contain dark:hidden"
+                />
+                <img
+                  src="./logo-litterafilo.webp"
+                  alt=""
+                  className="hidden h-4 w-4 shrink-0 object-contain dark:block"
+                />
                 <span>Creado por Litteráfilo</span>
                 <svg
                   viewBox="0 0 24 24"
