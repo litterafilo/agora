@@ -114,9 +114,29 @@ export function LandingView({
       <main className="relative z-10 mx-auto max-w-6xl px-5 pb-10 pt-8 sm:px-8 sm:pt-11">
         {/* Hero Title + Unified Depth Selector */}
         <section className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-          <h1 className="max-w-lg font-serif text-[2.25rem] font-normal leading-[1.08] tracking-[-0.02em] text-graphite dark:text-[#F2EFE9] sm:text-[3.1rem]">
-            Descubre tu mapa del pensamiento
-          </h1>
+          <div>
+            <a
+              href="https://www.instagram.com/litterafilo/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="mb-2.5 inline-flex items-center gap-2 text-xs font-medium text-graphite-muted transition-colors hover:text-graphite dark:text-[#A09D95] dark:hover:text-[#F2EFE9]"
+            >
+              <img
+                src="./logo-litterafilo.webp"
+                alt="Litteráfilo"
+                className="h-5 w-5 shrink-0 object-contain"
+              />
+              <span>
+                Creado por{' '}
+                <strong className="font-semibold text-graphite dark:text-[#F2EFE9]">
+                  Litteráfilo
+                </strong>
+              </span>
+            </a>
+            <h1 className="max-w-lg font-serif text-[2.25rem] font-normal leading-[1.08] tracking-[-0.02em] text-graphite dark:text-[#F2EFE9] sm:text-[3.1rem]">
+              Descubre tu mapa del pensamiento
+            </h1>
+          </div>
 
           <div
             role="group"

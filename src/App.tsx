@@ -427,11 +427,46 @@ export function App() {
               </button>
             </div>
 
-            <div className="flex items-center gap-2">
-              <AgoraLogo className="h-5 w-5 shrink-0 text-graphite dark:text-[#F2EFE9]" />
-              <span className="translate-y-[1px] font-serif text-sm font-normal leading-none text-graphite dark:text-[#F2EFE9]">
-                Ágora
-              </span>
+            <div className="flex flex-wrap items-center gap-4">
+              <a
+                href="https://www.instagram.com/litterafilo/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram de Litteráfilo"
+                className="inline-flex items-center gap-1.5 text-graphite-muted transition-colors hover:text-graphite dark:text-[#A09D95] dark:hover:text-[#F2EFE9]"
+              >
+                <img
+                  src="./logo-litterafilo.webp"
+                  alt=""
+                  className="h-4 w-4 shrink-0 object-contain"
+                />
+                <span>Creado por Litteráfilo</span>
+                <span aria-hidden="true">·</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="h-3.5 w-3.5 shrink-0"
+                  aria-hidden="true"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+                <span className="underline decoration-graphite/30 underline-offset-4 dark:decoration-white/30">
+                  @litterafilo
+                </span>
+              </a>
+
+              <div className="flex items-center gap-2">
+                <AgoraLogo className="h-5 w-5 shrink-0 text-graphite dark:text-[#F2EFE9]" />
+                <span className="translate-y-[1px] font-serif text-sm font-normal leading-none text-graphite dark:text-[#F2EFE9]">
+                  Ágora
+                </span>
+              </div>
             </div>
           </div>
         </footer>
