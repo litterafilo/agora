@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { ExternalLink, Heart, X } from 'lucide-react';
-import { KOFI_DONATION_URL, PAYPAL_DONATION_URL } from '../config/donations';
+import { KOFI_DONATION_URL } from '../config/donations';
 
 interface DonateModalProps {
   open: boolean;
@@ -22,7 +22,6 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
 
   if (!open) return null;
 
-  const hasPaypal = PAYPAL_DONATION_URL.trim().length > 0;
   const hasKofi = KOFI_DONATION_URL.trim().length > 0;
 
   return (
@@ -55,25 +54,10 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
         <p>
           Ágora es un proyecto independiente de Litteráfilo, gratuito, sin publicidad y sin venta de
           datos. Si te resulta útil y deseas contribuir voluntariamente a su mantenimiento, puedes
-          elegir la plataforma que prefieras:
+          hacerlo a través de Ko-fi:
         </p>
 
-        <div className="space-y-2.5 pt-1">
-          {hasPaypal && (
-            <a
-              href={PAYPAL_DONATION_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex w-full items-center justify-between gap-2 rounded-lg bg-[#0070BA] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#005ea6]"
-            >
-              <span>Continuar con PayPal</span>
-              <span className="inline-flex items-center gap-1.5 text-xs font-normal text-white/85">
-                <span>en español</span>
-                <ExternalLink className="h-3.5 w-3.5" />
-              </span>
-            </a>
-          )}
-
+        <div className="pt-1">
           {hasKofi && (
             <a
               href={KOFI_DONATION_URL}
