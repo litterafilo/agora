@@ -121,11 +121,13 @@ export function LandingView({
               rel="noopener noreferrer"
               className="mb-2.5 inline-flex items-center gap-2 text-xs font-medium text-graphite-muted transition-colors hover:text-graphite dark:text-[#A09D95] dark:hover:text-[#F2EFE9]"
             >
-              <img
-                src="./logo-litterafilo.webp"
-                alt="Litteráfilo"
-                className="h-5 w-5 shrink-0 object-contain"
-              />
+              <span className="inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-[#1A1916] p-1 dark:bg-transparent dark:p-0">
+                <img
+                  src="./logo-litterafilo.webp"
+                  alt="Litteráfilo"
+                  className="h-full w-full object-contain"
+                />
+              </span>
               <span>
                 Creado por{' '}
                 <strong className="font-semibold text-graphite dark:text-[#F2EFE9]">

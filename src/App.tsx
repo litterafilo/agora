@@ -433,15 +433,17 @@ export function App() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Instagram de Litteráfilo"
-                className="inline-flex items-center gap-1.5 text-graphite-muted transition-colors hover:text-graphite dark:text-[#A09D95] dark:hover:text-[#F2EFE9]"
+                title="Instagram de Litteráfilo"
+                className="inline-flex items-center gap-2 text-graphite-muted transition-colors hover:text-graphite dark:text-[#A09D95] dark:hover:text-[#F2EFE9]"
               >
-                <img
-                  src="./logo-litterafilo.webp"
-                  alt=""
-                  className="h-4 w-4 shrink-0 object-contain"
-                />
+                <span className="inline-flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-[#1A1916] p-[3px] dark:bg-transparent dark:p-0">
+                  <img
+                    src="./logo-litterafilo.webp"
+                    alt=""
+                    className="h-full w-full object-contain"
+                  />
+                </span>
                 <span>Creado por Litteráfilo</span>
-                <span aria-hidden="true">·</span>
                 <svg
                   viewBox="0 0 24 24"
                   fill="none"
@@ -456,9 +458,6 @@ export function App() {
                   <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
                   <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
                 </svg>
-                <span className="underline decoration-graphite/30 underline-offset-4 dark:decoration-white/30">
-                  @litterafilo
-                </span>
               </a>
 
               <div className="flex items-center gap-2">
