@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 import { ExternalLink, Heart, X } from 'lucide-react';
-import { PAYPAL_DONATION_URL } from '../config/donations';
+import { KOFI_DONATION_URL, PAYPAL_DONATION_URL } from '../config/donations';
 
 interface DonateModalProps {
   open: boolean;
@@ -22,7 +22,8 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
 
   if (!open) return null;
 
-  const hasUrl = PAYPAL_DONATION_URL.trim().length > 0;
+  const hasPaypal = PAYPAL_DONATION_URL.trim().length > 0;
+  const hasKofi = KOFI_DONATION_URL.trim().length > 0;
 
   return (
     <dialog
@@ -37,7 +38,7 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
         <div className="flex items-center gap-2.5">
           <Heart className="h-4 w-4 text-bronze dark:text-bronze-light" />
           <h2 className="font-serif text-xl font-medium tracking-tight">
-            Apoyo voluntario vía Ko-fi
+            Apoyo voluntario
           </h2>
         </div>
         <button
@@ -52,35 +53,42 @@ export function DonateModal({ open, onClose }: DonateModalProps) {
 
       <div className="space-y-4 px-6 py-5 text-sm leading-relaxed text-graphite-muted dark:text-[#A09D95]">
         <p>
-          Ágora es un proyecto independiente, gratuito, sin publicidad y sin venta de datos. Si te
-          resulta útil y deseas contribuir voluntariamente a su mantenimiento, puedes hacerlo a
-          través de Ko-fi.
+          Ágora es un proyecto independiente de Litteráfilo, gratuito, sin publicidad y sin venta de
+          datos. Si te resulta útil y deseas contribuir voluntariamente a su mantenimiento, puedes
+          elegir la plataforma que prefieras:
         </p>
 
-        {hasUrl ? (
-          <div className="pt-2">
+        <div className="space-y-2.5 pt-1">
+          {hasPaypal && (
             <a
               href={PAYPAL_DONATION_URL}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#0070BA] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#005ea6]"
+              className="inline-flex w-full items-center justify-between gap-2 rounded-lg bg-[#0070BA] px-4 py-2.5 text-sm font-medium text-white transition-colors hover:bg-[#005ea6]"
             >
-              <span>Continuar a Ko-fi</span>
-              <ExternalLink className="h-4 w-4" />
+              <span>Continuar con PayPal</span>
+              <span className="inline-flex items-center gap-1.5 text-xs font-normal text-white/85">
+                <span>en español</span>
+                <ExternalLink className="h-3.5 w-3.5" />
+              </span>
             </a>
-          </div>
-        ) : (
-          <div className="rounded-lg border border-ivory-border bg-ivory-soft p-4 text-xs dark:border-charcoal-border dark:bg-charcoal-surface">
-            <p className="font-medium text-graphite dark:text-[#F2EFE9]">
-              Enlace de Ko-fi pendiente de configurar
-            </p>
-            <p className="mt-1">
-              Añade tu enlace personal de Ko-fi (<span className="font-mono">ko-fi.com/...</span>) en{' '}
-              <span className="font-mono">src/config/donations.ts</span> para activar la
-              redirección directa a Ko-fi.
-            </p>
-          </div>
-        )}
+          )}
+
+          {hasKofi && (
+            <a
+              href={KOFI_DONATION_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex w-full items-center justify-between gap-2 rounded-lg border border-ivory-border bg-ivory-soft px-4 py-2.5 text-sm font-medium text-graphite transition-colors hover:bg-ivory-border/50 dark:border-charcoal-border dark:bg-charcoal-surface dark:text-[#F2EFE9] dark:hover:bg-charcoal-border/60"
+            >
+              <span>Continuar con Ko-fi</span>
+              <span className="inline-flex items-center gap-1.5 text-xs font-normal text-graphite-muted dark:text-[#A09D95]">
+                <span>interfaz en inglés</span>
+                <ExternalLink className="h-3.5 w-3.5" />
+              </span>
+            </a>
+          )}
+        </div>
       </div>
     </dialog>
   );

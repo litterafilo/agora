@@ -1,5 +1,5 @@
 /**
- * URL directa de Ko-fi para donaciones voluntarias.
- * Si se deja vacía, el botón abrirá el diálogo informativo para configurarla o indicar el enlace.
+ * URLs para donaciones voluntarias desde el diálogo de apoyo de Ágora.
  */
-export const PAYPAL_DONATION_URL = 'https://ko-fi.com/litterafilo';
+export const PAYPAL_DONATION_URL = 'https://paypal.me/litterafilo';
+export const KOFI_DONATION_URL = 'https://ko-fi.com/litterafilo';
